@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "PescFish Mobile",
+    "slug": "pescfish-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pescfish",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "android": { "package": "br.edu.ifro.pescfishmobile" },
+    "ios": { "bundleIdentifier": "br.edu.ifro.pescfishmobile" }
+  }
+}
